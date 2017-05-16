@@ -1,1 +1,1 @@
-Welcome to the sakura2 wiki!
+Welcome to the sakura wiki!
